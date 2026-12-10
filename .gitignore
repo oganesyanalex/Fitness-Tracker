@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.local
+*.tsbuildinfo
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.npmrc
+.wrangler/
+*.pem
+*.key
+*.p12
+*.pfx
